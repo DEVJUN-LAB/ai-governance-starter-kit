@@ -1,0 +1,4 @@
+department,tool_name,purpose,account_type,max_data_class,usage_frequency,replaceable_by_approved_tool,notes
+engineering,example-code-assistant,code review,personal_paid,3,daily,partial,example row - replace with survey results
+marketing,example-chatbot,copy drafting,personal_free,2,weekly,yes,example row - replace with survey results
+support,example-summarizer,meeting notes,enterprise,2,weekly,yes,example row - replace with survey results

@@ -1,0 +1,52 @@
+{
+  "baseline_date": "2026-12-28",
+  "examples": [
+    {
+      "ai_generated": true,
+      "content_class": "general_generated",
+      "content_id": "example-text-001",
+      "content_type": "text",
+      "generated_at": "2026-12-28T00:00:00+09:00",
+      "human_reviewed": false,
+      "is_deepfake_or_synthetic_person": false,
+      "label_placement": [
+        "ui_badge",
+        "export_metadata"
+      ],
+      "label_text": "AI 생성",
+      "model_or_service": "{model or service name}",
+      "notice_shown_to_user": true
+    },
+    {
+      "ai_generated": true,
+      "content_class": "deepfake_synthetic",
+      "content_id": "example-voice-001",
+      "content_type": "audio",
+      "generated_at": "2026-12-28T00:00:00+09:00",
+      "human_reviewed": true,
+      "is_deepfake_or_synthetic_person": true,
+      "label_placement": [
+        "ui_badge",
+        "audio_intro_notice",
+        "export_metadata"
+      ],
+      "label_text": "AI 합성 콘텐츠",
+      "model_or_service": "{model or service name}",
+      "notice_shown_to_user": true,
+      "synthetic_subject": {
+        "consent_obtained": true,
+        "consent_record_ref": "{internal consent record id}",
+        "depicts_real_person": true
+      }
+    }
+  ],
+  "field_guide": {
+    "content_class": "general_generated = 일반 생성물, deepfake_synthetic = 실존 인물·음성·영상을 합성한 딥페이크/합성물",
+    "is_deepfake_or_synthetic_person": "합성물 구분의 핵심 플래그. true이면 합성물용 라벨과 동의 기록을 함께 남긴다",
+    "label_placement": "표시가 노출되는 접점 목록(ui_badge, export_metadata, audio_intro_notice 등)",
+    "label_text": "이용자에게 실제로 표시되는 문구. 일반 생성물과 합성물은 서로 다른 라벨을 쓴다",
+    "notice_shown_to_user": "생성 시점에 사전 고지가 노출됐는지 여부"
+  },
+  "notice": "Template example only; not legal advice. Adapt fields to your service and review with counsel before use.",
+  "schema_version": 1
+}

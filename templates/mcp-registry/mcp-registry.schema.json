@@ -1,0 +1,97 @@
+{
+  "$defs": {
+    "server": {
+      "additionalProperties": false,
+      "properties": {
+        "approver": {
+          "description": "Person or role that approved this server for internal use.",
+          "minLength": 1,
+          "type": "string"
+        },
+        "data_class": {
+          "description": "1 public, 2 internal general, 3 source code/design, 4 personal data/production DB.",
+          "maximum": 4,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "owner": {
+          "description": "Team or person responsible for operating this server.",
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "description": "Only 'approved' passes validation; other values are violations.",
+          "enum": [
+            "approved",
+            "pending",
+            "suspended",
+            "revoked"
+          ],
+          "type": "string"
+        },
+        "tools": {
+          "items": {
+            "$ref": "#/$defs/tool"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "name",
+        "owner",
+        "approver",
+        "status",
+        "data_class",
+        "tools"
+      ],
+      "type": "object"
+    },
+    "tool": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "permission_level": {
+          "description": "1 read, 2 create, 3 modify, 4 external transfer, 5 admin.",
+          "maximum": 5,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "name",
+        "permission_level"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "mcp-registry.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "servers": {
+      "description": "Approved MCP servers. Unapproved servers must not be listed.",
+      "items": {
+        "$ref": "#/$defs/server"
+      },
+      "type": "array"
+    },
+    "version": {
+      "const": 1,
+      "description": "Registry format version. Only 1 is supported.",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "version",
+    "servers"
+  ],
+  "title": "Internal MCP server approval registry",
+  "type": "object"
+}

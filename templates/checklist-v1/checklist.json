@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "baseline_date": "2026-12-28",
+  "notice": "Example statuses filled in for scoring demo; replace with your organization's actual status. Not legal advice.",
+  "areas": [
+    {
+      "id": "ai-basic-act-art31",
+      "title": "AI 기본법 제31조",
+      "items": [
+        {
+          "id": "art31-notice-copy",
+          "title": "약관·온보딩·UI 배너 사전 고지 문구 적용",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "art31-generated-label",
+          "title": "일반 생성물 표시(라벨·메타데이터) 적용",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "art31-deepfake-distinction",
+          "title": "딥페이크/합성물 구분 기준과 별도 표시 적용",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "art31-copy-review-cycle",
+          "title": "고지 문구 기준일·개정 이력 관리",
+          "required": false,
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "id": "shadow-ai-inventory",
+      "title": "섀도우 AI 인벤토리",
+      "items": [
+        {
+          "id": "shadow-survey",
+          "title": "구성원 AI 도구 사용 현황 조사 실시",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "shadow-approved-list",
+          "title": "승인 도구 목록 게시와 신청 경로 운영",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "shadow-enterprise-accounts",
+          "title": "데이터 3등급 이상 업무의 엔터프라이즈 계정 전환",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "shadow-quarterly-resurvey",
+          "title": "분기별 재조사 일정 운영",
+          "required": false,
+          "status": "not_done"
+        }
+      ]
+    },
+    {
+      "id": "vendor-privacy",
+      "title": "벤더·개인정보",
+      "items": [
+        {
+          "id": "vendor-training-optout",
+          "title": "벤더 계약의 학습 사용 제외 조건 확인",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "vendor-retention",
+          "title": "데이터 보존 기간·삭제 조건 확인",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "vendor-subprocessors",
+          "title": "하위 처리자·데이터 소재지 확인",
+          "required": false,
+          "status": "partial"
+        },
+        {
+          "id": "vendor-dpa",
+          "title": "개인정보 처리 위탁 계약 체결",
+          "required": true,
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "mcp-agent-permissions",
+      "title": "MCP·에이전트 권한",
+      "items": [
+        {
+          "id": "mcp-registry",
+          "title": "MCP 서버 승인 대장 운영과 승인자 지정",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "mcp-permission-levels",
+          "title": "도구 권한 1~5등급 분류와 데이터 등급 대조",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "mcp-human-approval",
+          "title": "외부 전송·관리자 도구의 사람 승인 절차",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "mcp-registry-ci",
+          "title": "승인 대장 변경 시 CI 검증 게이트 적용",
+          "required": false,
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "data-classification",
+      "title": "데이터 등급",
+      "items": [
+        {
+          "id": "data-class-definition",
+          "title": "데이터 1~4등급 정의와 예시 게시",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "data-class-labeling",
+          "title": "주요 데이터셋·문서 등급 표시",
+          "required": false,
+          "status": "partial"
+        },
+        {
+          "id": "data-class-egress",
+          "title": "등급별 외부 입력·반출 기준 적용",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "data-class-masking",
+          "title": "개인정보 마스킹·가명처리 절차 운영",
+          "required": true,
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "operations-logging",
+      "title": "운영·로그",
+      "items": [
+        {
+          "id": "ops-audit-log",
+          "title": "도구 호출·승인 이력 감사 로그 기록",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "ops-log-retention",
+          "title": "로그 보존 기간과 접근 권한 기준",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "ops-cost-monitoring",
+          "title": "사용량·비용 모니터링과 상한 알림",
+          "required": false,
+          "status": "not_done"
+        },
+        {
+          "id": "ops-model-change",
+          "title": "모델·벤더 변경 시 재검증 절차",
+          "required": false,
+          "status": "not_applicable"
+        }
+      ]
+    },
+    {
+      "id": "incident-response",
+      "title": "사고 대응",
+      "items": [
+        {
+          "id": "incident-contact",
+          "title": "AI 관련 사고 접수 경로와 담당자 지정",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "incident-data-leak",
+          "title": "미승인 도구 입력 시 범위 확인·삭제 요청 절차",
+          "required": true,
+          "status": "done"
+        },
+        {
+          "id": "incident-label-report",
+          "title": "생성물 표시 관련 신고·삭제 요청 절차",
+          "required": false,
+          "status": "partial"
+        },
+        {
+          "id": "incident-drill",
+          "title": "연 1회 사고 대응 점검 훈련",
+          "required": false,
+          "status": "not_done"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "servers": [
+    {
+      "approver": "security-lead",
+      "data_class": 2,
+      "name": "internal-docs-search",
+      "owner": "platform-team",
+      "status": "approved",
+      "tools": [
+        {
+          "name": "search_docs",
+          "permission_level": 1
+        },
+        {
+          "name": "create_doc_draft",
+          "permission_level": 2
+        }
+      ]
+    },
+    {
+      "approver": "engineering-lead",
+      "data_class": 3,
+      "name": "source-code-assistant",
+      "owner": "dev-tools-team",
+      "status": "approved",
+      "tools": [
+        {
+          "name": "read_file",
+          "permission_level": 1
+        },
+        {
+          "name": "create_branch",
+          "permission_level": 2
+        },
+        {
+          "name": "edit_file",
+          "permission_level": 3
+        }
+      ]
+    },
+    {
+      "approver": "privacy-lead",
+      "data_class": 4,
+      "name": "customer-support-lookup",
+      "owner": "support-team",
+      "status": "approved",
+      "tools": [
+        {
+          "name": "lookup_customer",
+          "permission_level": 1
+        },
+        {
+          "name": "create_support_note",
+          "permission_level": 2
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
