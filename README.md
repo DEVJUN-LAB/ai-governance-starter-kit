@@ -21,6 +21,10 @@ AI 거버넌스를 처음 도입하는 조직이 바로 복사해 쓸 수 있는
 ## 설치와 사용법
 
 ```bash
+git clone https://github.com/DEVJUN-LAB/ai-governance-starter-kit.git
+cd ai-governance-starter-kit
+python -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
 python -m pip install -e ".[dev]"   # 개발 도구 포함 설치
 
 # MCP 승인 대장 검증 (위반 시 exit 1)
