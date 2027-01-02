@@ -77,6 +77,7 @@ pytest -v --cov=ai_governance_kit
 - [AI 거버넌스 콘텐츠 시리즈 공지](https://devjun.net/ai-governance-content-series/?utm_source=github&utm_medium=readme&utm_campaign=ai_gov)
 - [AI 기본법 제31조 사전 고지·표시·과태료](https://devjun.net/ai-basic-act-article31-generative-ai-notice/?utm_source=github&utm_medium=readme&utm_campaign=ai_gov)
 - [사내 시스템 MCP 권한·감사 설계](https://devjun.net/mcp-permission-audit-design/?utm_source=github&utm_medium=readme&utm_campaign=ai_gov)
+- [사내 MCP 서버·코딩 에이전트 승인 목록과 권한 통제 설계 가이드](https://devjun.net/mcp-server-approval-list-permission-control/?utm_source=github&utm_medium=readme&utm_campaign=ai_gov)
 
 ## Contact & License
 
